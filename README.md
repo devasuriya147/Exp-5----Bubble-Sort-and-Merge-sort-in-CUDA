@@ -328,4 +328,4 @@ int main() {
 
 
 ## RESULT:
-Thus, the program has been executed using CUDA to 
+Thus, the program has been executed successfully using CUDA to implement Bubble Sort and Merge Sort on both CPU and GPU. The sorting algorithms were used to arrange the elements of an unsorted array in ascending order. The execution times were measured and compared to analyze the performance of parallel processing using CUDA. Hence, the sorted output was obtained successfully.
